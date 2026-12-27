@@ -6,6 +6,8 @@ This app uses the 3rd party service AdMob to serve ads within the app. Through A
 
 The Advertising Identifier (IDFA) is a unique ID for each iOS device and is the only way to offer targeted ads. Users can choose to limit ad targeting on their iOS device.
 
-This app uses the Advertising Identifier through AdMob and respects the Limit Ad Tracking setting.
+On iPhone and iPad, this app uses the Advertising Identifier through AdMob only if you allow tracking when iOS asks.
 
-The user data stored on the app is limited to the user's list of favorited stops. No user data is stored outside of the application itself. The user's list of favorite stops will be retained until the app is deleted. If the app is deleted, the user's list of favorite stops, which is all the user data the app stores, will be deleted.
+On iPhone and iPad, this app uses Google Analytics for Firebase to understand how the app is used and to improve it. Google receives the stops you view, search for or favorite, the routes and buses you look up, the text you type into stop search or into the question about which app or region you wanted, loading times and errors, ad events, and device information such as model, OS version and an app identifier. See [Google's privacy policy](https://policies.google.com/privacy).
+
+Your list of favorited stops is stored on your device and is deleted if the app is deleted.
